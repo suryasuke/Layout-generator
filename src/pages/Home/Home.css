@@ -1,0 +1,83 @@
+.shape-page {
+  padding: 0px 20px 20px 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  background: linear-gradient(90deg , rgb(245, 242, 232) ,rgb(250, 253, 244), rgb(255, 241, 241));
+  height: 100vh;
+}
+
+.shape-form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.deleteicon{
+  cursor: pointer;  
+  color: red; 
+
+}
+.N-S{
+  display : flex;
+  gap :10px;
+  align-items: center;
+  
+  
+} 
+
+.shape-form select,
+.shape-form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.shape-form button {
+  padding: 10px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.shape-form button:hover {
+  background: #ffffff;
+  color: #3b82f6;
+  border: 2px solid #3b82f6;
+}
+
+.shapes-preview {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.shape-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.shape {
+  
+  border: 2px solid #000;
+}
+.animation-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+} 
+.sad-animation-404 {
+  width: 150px;
+  height: 150px;
+} 
